@@ -1,0 +1,3 @@
+- [ ] `python3 scripts/audit-source.py`, `./scripts/check.sh` and `./scripts/build.sh` pass
+- [ ] No real meeting data, cards or personal paths
+- [ ] New user-facing text is in `app/Strings.swift` in English and Russian
