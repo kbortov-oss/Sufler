@@ -33,7 +33,7 @@
 ## Быстрый старт
 
 ```sh
-git clone <этот репозиторий> sufler && cd sufler
+git clone https://github.com/kbortov-oss/Sufler.git sufler && cd sufler
 ./scripts/setup.sh --example   # окружение Python, модель, папка данных, примерные карточки
 ./scripts/build.sh             # собирает dist/Sufler.app и не запускает его
 open dist/Sufler.app
