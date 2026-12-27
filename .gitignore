@@ -1,0 +1,33 @@
+# Build output
+.build/
+dist/
+*.app/
+*.dSYM/
+*.zip
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Private: never publish meetings, personal data or the audit denylist
+.private/
+sessions/
+*.f32
+*.wav
+*.jsonl
+*.log
+/cards.json
+/cards.csv
+/cards.xlsx
+/prompt.txt
+/config.json
+asr/cards.json
+asr/prompt.txt
+asr/place.json
+.env
+.env.*
+.claude/
+.codex/
+.idea/
+.vscode/
