@@ -33,7 +33,7 @@ This is an experimental source release: you build it yourself. No prebuilt app i
 ## Quick start
 
 ```sh
-git clone <this repository> sufler && cd sufler
+git clone https://github.com/kbortov-oss/Sufler.git sufler && cd sufler
 ./scripts/setup.sh --example   # Python env, model download, data folder, example cards
 ./scripts/build.sh             # builds dist/Sufler.app, does not launch it
 open dist/Sufler.app
