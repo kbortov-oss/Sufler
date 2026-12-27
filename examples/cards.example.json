@@ -1,0 +1,319 @@
+[
+ {
+  "title": "Revenue this year",
+  "short": "Revenue",
+  "group": "Overview",
+  "keys": [
+   "revenue",
+   "turnover",
+   "sales this year"
+  ],
+  "figures": [
+   {
+    "value": "1,284",
+    "unit": "k$",
+    "label": "revenue 2026"
+   },
+   {
+    "value": "+18",
+    "unit": "%",
+    "label": "vs 2025"
+   }
+  ],
+  "months": [
+   {
+    "label": "Oct",
+    "value": "118"
+   },
+   {
+    "label": "Nov",
+    "value": "126"
+   },
+   {
+    "label": "Dec",
+    "value": "171"
+   }
+  ],
+  "text": "December is the peak: holiday gift boxes add about 40 k$."
+ },
+ {
+  "title": "Gross margin",
+  "short": "Margin",
+  "group": "Overview",
+  "keys": [
+   "margin"
+  ],
+  "figures": [
+   {
+    "value": "61.7",
+    "unit": "%",
+    "label": "gross margin"
+   }
+  ],
+  "text": "Down 3 points since green coffee got more expensive."
+ },
+ {
+  "title": "Cash on hand",
+  "short": "Cash",
+  "group": "Overview",
+  "keys": [
+   "cash",
+   "runway",
+   "in the bank"
+  ],
+  "figures": [
+   {
+    "value": "207",
+    "unit": "k$",
+    "label": "in the bank"
+   },
+   {
+    "value": "9",
+    "unit": "mo",
+    "label": "runway"
+   }
+  ],
+  "text": "Runway assumes no new café opens this year."
+ },
+ {
+  "title": "All cafés",
+  "short": "Cafés",
+  "group": "Cafés",
+  "keys": [
+   "caf[eé]s\\b",
+   "all shops"
+  ],
+  "figures": [
+   {
+    "value": "846",
+    "unit": "k$",
+    "label": "café revenue"
+   }
+  ],
+  "parts": [
+   "Harbor Street café",
+   "Old Mill café",
+   "Station kiosk"
+  ],
+  "months": [
+   {
+    "label": "Oct",
+    "value": "77"
+   },
+   {
+    "label": "Nov",
+    "value": "81"
+   },
+   {
+    "label": "Dec",
+    "value": "109"
+   }
+  ],
+  "text": "Three locations, about two thirds of the business."
+ },
+ {
+  "title": "Harbor Street café",
+  "short": "Harbor Street",
+  "group": "Cafés",
+  "keys": [
+   "harbou?r street",
+   "harbou?r"
+  ],
+  "figures": [
+   {
+    "value": "402",
+    "unit": "k$",
+    "label": "revenue"
+   },
+   {
+    "value": "640",
+    "label": "cups a day"
+   }
+  ],
+  "months": [
+   {
+    "label": "Oct",
+    "value": "36"
+   },
+   {
+    "label": "Nov",
+    "value": "38"
+   },
+   {
+    "label": "Dec",
+    "value": "52"
+   }
+  ],
+  "text": "Lease renewal is due in March."
+ },
+ {
+  "title": "Old Mill café",
+  "short": "Old Mill",
+  "group": "Cafés",
+  "keys": [
+   "old mill"
+  ],
+  "figures": [
+   {
+    "value": "271",
+    "unit": "k$",
+    "label": "revenue"
+   },
+   {
+    "value": "410",
+    "label": "cups a day"
+   }
+  ],
+  "months": [
+   {
+    "label": "Oct",
+    "value": "25"
+   },
+   {
+    "label": "Nov",
+    "value": "26"
+   },
+   {
+    "label": "Dec",
+    "value": "33"
+   }
+  ],
+  "text": "Weekend brunch is half of its sales."
+ },
+ {
+  "title": "Station kiosk",
+  "short": "Station",
+  "group": "Cafés",
+  "keys": [
+   "station",
+   "kiosk"
+  ],
+  "figures": [
+   {
+    "value": "173",
+    "unit": "k$",
+    "label": "revenue"
+   }
+  ],
+  "months": [
+   {
+    "label": "Oct",
+    "value": "16"
+   },
+   {
+    "label": "Nov",
+    "value": "17"
+   },
+   {
+    "label": "Dec",
+    "value": "24"
+   }
+  ],
+  "text": "Open since April, already profitable."
+ },
+ {
+  "title": "Wholesale beans",
+  "short": "Wholesale",
+  "group": "Wholesale",
+  "keys": [
+   "wholesale",
+   "beans to offices",
+   "b2b"
+  ],
+  "figures": [
+   {
+    "value": "438",
+    "unit": "k$",
+    "label": "wholesale revenue"
+   },
+   {
+    "value": "37",
+    "label": "office accounts"
+   }
+  ],
+  "text": "Top three accounts bring 41% of wholesale."
+ },
+ {
+  "title": "Subscriptions",
+  "short": "Subscriptions",
+  "group": "Wholesale",
+  "keys": [
+   "subscri"
+  ],
+  "figures": [
+   {
+    "value": "1,920",
+    "label": "subscribers"
+   },
+   {
+    "value": "23",
+    "unit": "k$",
+    "label": "a month"
+   }
+  ],
+  "text": "Churn is 4% a month, best after the tasting box."
+ },
+ {
+  "title": "Green coffee price",
+  "short": "Green coffee",
+  "group": "Costs",
+  "keys": [
+   "green coffee",
+   "bean price",
+   "coffee price"
+  ],
+  "figures": [
+   {
+    "value": "6.85",
+    "unit": "$/kg",
+    "label": "average price"
+   },
+   {
+    "value": "+22",
+    "unit": "%",
+    "label": "in a year"
+   }
+  ],
+  "text": "Hedged until June for half of the volume."
+ },
+ {
+  "title": "Payroll",
+  "short": "Payroll",
+  "group": "Costs",
+  "keys": [
+   "payroll",
+   "salar",
+   "wages",
+   "staff cost"
+  ],
+  "figures": [
+   {
+    "value": "509",
+    "unit": "k$",
+    "label": "a year"
+   },
+   {
+    "value": "31",
+    "label": "people"
+   }
+  ],
+  "text": "Baristas are 70% of payroll."
+ },
+ {
+  "title": "Rent",
+  "short": "Rent",
+  "group": "Costs",
+  "keys": [
+   "\\brent\\b",
+   "lease"
+  ],
+  "figures": [
+   {
+    "value": "94",
+    "unit": "k$",
+    "label": "a year"
+   }
+  ],
+  "text": "Harbor Street is the most expensive lease."
+ }
+]

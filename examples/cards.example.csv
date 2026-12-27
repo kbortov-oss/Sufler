@@ -1,0 +1,4 @@
+title,short,group,keys,value,label,unit,value2,label2,unit2,months,parts,text
+Revenue this year,Revenue,Overview,revenue;turnover,"1,284",revenue 2026,k$,+18,vs 2025,%,Oct=118; Nov=126; Dec=171,,December is the peak.
+Gross margin,Margin,Overview,margin,61.7,gross margin,%,,,,,,Down 3 points since green coffee got more expensive.
+Rent,Rent,Costs,\brent\b;lease,94,a year,k$,,,,,,Harbor Street is the most expensive lease.

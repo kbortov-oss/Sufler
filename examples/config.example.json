@@ -1,0 +1,9 @@
+{
+ "language": "auto",
+ "ui_language": "auto",
+ "location": {"lat": null, "lon": null},
+ "theme": "auto",
+ "agent_name": "",
+ "python": "",
+ "model": "mlx-community/whisper-large-v3-turbo"
+}
