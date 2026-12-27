@@ -17,11 +17,11 @@ sessions/
 *.wav
 *.jsonl
 *.log
-/cards.json
-/cards.csv
-/cards.xlsx
-/prompt.txt
-/config.json
+cards.json
+cards.csv
+cards.xlsx
+prompt.txt
+config.json
 asr/cards.json
 asr/prompt.txt
 asr/place.json
@@ -31,3 +31,6 @@ asr/place.json
 .codex/
 .idea/
 .vscode/
+
+# Example data is the only allowed exception
+!examples/**
